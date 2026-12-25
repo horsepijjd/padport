@@ -1,0 +1,3 @@
+cd \TEST\GAME
+SNESKEY /x
+

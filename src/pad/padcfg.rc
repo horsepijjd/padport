@@ -1,0 +1,25 @@
+#include <windows.h>
+#include "../inc/padcfg.h"
+
+/* fits a 320 x 200 screen with the 8 x 8 system font (CGA): 156 x 132 dialog units;
+   system colours only, so it works in monochrome */
+IDD_PADCFG_ DIALOG 2, 2, 156, 132
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "PadPort settings"
+BEGIN
+    LTEXT           "&Joy", -1, 4, 6, 22, 8
+    COMBOBOX        IDC_JOY, 28, 4, 124, 100, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "&Dev", -1, 4, 20, 22, 8
+    COMBOBOX        IDC_DEV, 28, 18, 124, 100, CBS_DROPDOWN | CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "", IDC_DESC, 4, 32, 148, 8, SS_NOPREFIX
+    LTEXT           "&Btns", -1, 4, 46, 22, 8
+    EDITTEXT        IDC_BTN, 28, 44, 124, 12, ES_AUTOHSCROLL
+    LTEXT           "&Keys", -1, 4, 60, 22, 8
+    EDITTEXT        IDC_KEYS, 28, 58, 124, 12, ES_AUTOHSCROLL
+    LTEXT           "", IDC_STATE, 4, 74, 148, 18, SS_NOPREFIX
+    PUSHBUTTON      "De&faults", IDC_DEFAULT, 4, 96, 46, 14
+    PUSHBUTTON      "&Help", IDC_VHELP, 55, 96, 46, 14
+    PUSHBUTTON      "&Apply", IDC_APPLY, 106, 96, 46, 14
+    DEFPUSHBUTTON   "OK", IDOK, 30, 114, 46, 14
+    PUSHBUTTON      "Cancel", IDCANCEL, 80, 114, 46, 14
+END

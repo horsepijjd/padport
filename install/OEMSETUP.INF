@@ -1,0 +1,8 @@
+; OEMSETUP.INF - PadPort joystick driver for the Drivers applet of the Control Panel
+; (Windows 3.0 with Multimedia Extensions, Windows 3.1)
+[disks]
+    1 =. ,"PadPort driver disk",padport.drv
+
+[Installable.Drivers]
+; key    = filename, type(s), description, VxD(s), Default Params
+padport     = 1:padport.drv, "joystick", "PadPort virtual joystick and console pad driver",,

@@ -1,0 +1,4 @@
+cd \WINDOWS
+win /s \TEST\JOYTEST.EXE mm
+echo DONE > \TEST\DONE.TXT
+

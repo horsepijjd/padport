@@ -1,0 +1,31 @@
+; unattended Windows NT 4.0 Workstation setup for the PadPort test machine (no network)
+[Unattended]
+OemPreinstall = no
+ConfirmHardware = no
+NtUpgrade = no
+Win31Upgrade = no
+TargetPath = WINNT
+OverwriteOemFilesOnUpgrade = no
+NoWaitAfterTextMode = 1
+NoWaitAfterGUIMode = 1
+FileSystem = LeaveAlone
+ExtendOEMPartition = 0
+
+[UserData]
+FullName = "PadPort"
+OrgName = "PadPort"
+ComputerName = PADTEST
+ProductId = "111-1111111"
+
+[GuiUnattended]
+OemSkipWelcome = 1
+OEMBlankAdminPassword = 1
+TimeZone = "(GMT) Greenwich Mean Time; Dublin, Edinburgh, Lisbon, London"
+
+[Display]
+ConfigureAtLogon = 0
+BitsPerPel = 4
+XResolution = 640
+YResolution = 480
+VRefresh = 60
+AutoConfirm = 1

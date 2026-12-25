@@ -1,0 +1,9 @@
+# build output
+/obj/
+/bin/
+# reference material extracted from SDK / DDK / OS media (copyrighted, not part of PADPORT)
+/.ref/
+# scratch scripts
+/.scratch/
+# Python bytecode
+__pycache__/
